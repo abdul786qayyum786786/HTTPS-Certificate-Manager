@@ -1,0 +1,48 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated certificates and private keys
+ca/
+certs/
+*.key
+*.pem
+*.p12
+*.pfx
+*-key.pem
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# Test and temporary files
+.pytest_cache/
+.coverage
+*.log
+*.tmp
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment
+.env
+.env.*
+
+# Generated public Root CA installation files
+*.cer
+*.crt
+*.mobileconfig
+
+# Private keys
+*.pem
+*.key
+*-key.pem
